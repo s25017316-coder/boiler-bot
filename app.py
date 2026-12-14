@@ -7,7 +7,7 @@ from flask import Flask, request, jsonify
 
 app = Flask(__name__)
 
-BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "9035492152:AAFExmRGivwbNcAgwTkTvEL1Sav18ttuRXQ")
+BOT_TOKEN = os.environ.get("TG_BOT_TOKEN")
 RECIPIENTS = [7668006338, 9191128026]
 STATE_FILE = "bot_state.json"
 
